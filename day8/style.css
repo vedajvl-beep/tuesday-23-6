@@ -1,0 +1,21 @@
+body {
+    background-color: rgb(81, 131, 103);
+}
+
+form {
+    background-color: white;
+    width: 370px;
+    height: 350px;
+    padding: 30px;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.formarea {
+    height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
